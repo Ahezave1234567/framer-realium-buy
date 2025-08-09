@@ -1,0 +1,51 @@
+{
+  "name": "framer-realium-buy",
+  "version": "1.0.0",
+  "description": "Framer code component to buy DVT via TokenSale (Sepolia) using USDT (Mock).",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": ["framer", "web3", "ethers", "tokensale", "realium"],
+  "dependencies": {
+    "ethers": "^5.7.2",
+    "framer": "^2.0.0",
+    "react": "^18.2.0"
+  },
+  "peerDependencies": {
+    "react": ">=17"
+  },
+  "framer": {
+    "displayName": "Realium Buy",
+    "components": [
+      {
+        "name": "BuyDVT",
+        "displayName": "Buy DVT (Sepolia)",
+        "props": {
+          "tokenSaleAddress": {
+            "type": "string",
+            "defaultValue": "0x3c87689C514EDF1d61d4bCF0EA85fD040507Eef7"
+          },
+          "usdtAddress": {
+            "type": "string",
+            "defaultValue": "0xB7Ae2a23BfE0c17086C536C92a0Db81a4C316DBf"
+          },
+          "usdtDecimals": {
+            "type": "number",
+            "defaultValue": 18
+          },
+          "amountUSDT": {
+            "type": "number",
+            "defaultValue": 1000
+          },
+          "buttonLabel": {
+            "type": "string",
+            "defaultValue": "Buy DVT with USDT"
+          },
+          "accentColor": {
+            "type": "string",
+            "defaultValue": "#FFD166"
+          }
+        }
+      }
+    ]
+  }
+}
